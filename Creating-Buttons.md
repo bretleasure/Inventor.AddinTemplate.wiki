@@ -1,6 +1,3 @@
-# Creating Buttons
-
-
 All buttons inherit `InventorButton`, which contains abstract methods for all of the required information for creating a button. There are also some optional properties and methods that can be used.
 
 
