@@ -58,6 +58,7 @@ The NuGet package [Inventor.InternalNames](https://github.com/bretleasure/Invent
 | Name         | Default Value | Description |
 |--------------| - | --- |
 | UseLargeIcon | true | Whether the button will be displayed with a Large Icon |
-| ShowText     | true | Whether the buttons label will be displayed |
+| ShowText     | true | Whether the button's label will be displayed |
+| Enabled      | true | Whether the button will be displayed |
 
 
