@@ -1,4 +1,14 @@
-All buttons inherit `InventorButton`, which contains abstract methods for all of the required information for creating a button. There are also some optional properties and methods that can be used.
+All buttons need to inherit the `InventorButton` class, which contains abstract methods for all of the required information for creating a button. There are also some optional properties and methods that can be used.
+
+## Adding button to the Ribbon
+
+The `InventorButton` class handles adding the button to the ribbon and executing the code when the button is clicked.
+
+All button classes in this project will be loaded into the Inventor UI. A button can be prevented from being loaded by overriding the `Enabled` property to return false.
+
+## Command Execution
+
+The code that should run when the button is clicked should be placed in the `Execute()` method.
 
 ## Required Methods
 
@@ -12,14 +22,17 @@ All buttons inherit `InventorButton`, which contains abstract methods for all of
 | GetButtonName() | The name of the button. This value will be shown as the text for the button if `ShowLabel` is set to true                                                                                                                                  |
 | GetDescriptionText() | The description text for the button                                                                                                                                                                                                        |
 | GetToolTipText() | the tool tip text for the button                                                                                                                                                                                                           |
-| GetLargeIconResourceName() | The resource to be used as the Large Icon for the button. The image should be a .PNG image and also an Embedded Resource.                                                                                                                  |
-| GetDarkThemeLargeIconResourceName() | The resource to be used as the Large Icon when Inventor's Dark Theme is used. The image should be a .PNG image and also an Embedded Resource.                                                                                              |
-| GetSmallIconResourceName() | The resource to be used as the Small Icon for the button. The image should be a .PNG image and also an Embedded Resource.                                                                                                                  |
-| GetDarkThemeSmallIconResourceName() | The resource to be used as the Small Icon when Inventor's Dark Theme is used. The image should be a .PNG image and also an Embedded Resource.                                                                                                                                                              |                                                                                                                                                                                                        
+| GetLargeIconResourceName() | The resource to be used as the Large Icon for the button. See [Icon Resources](#icon-resources)                                                                                                                    |
+| GetDarkThemeLargeIconResourceName() | The resource to be used as the Large Icon when Inventor's Dark Theme is used. See [Icon Resources](#icon-resources)                                                                                              |
+| GetSmallIconResourceName() | The resource to be used as the Small Icon for the button. See [Icon Resources](#icon-resources)                                                                                                                    |
+| GetDarkThemeSmallIconResourceName() | The resource to be used as the Small Icon when Inventor's Dark Theme is used. See [Icon Resources](#icon-resources)                                                                                                                                                                |                                                                                                                                                                                                        
 
 ### Internal Naming
 
 The NuGet package [Inventor.InternalNames](https://github.com/bretleasure/Inventor.InternalNames) is referenced in this template and contains all of the Internal Names for the Inventor Ribbon, RibbonTabs, and RibbonPanels. 
+
+### Icon Resources
+Button icons need to be .PNG files and be added to the project as embedded resources.
 
 ## Optional Properties
 
