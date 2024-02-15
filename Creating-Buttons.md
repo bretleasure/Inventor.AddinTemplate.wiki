@@ -60,5 +60,6 @@ The NuGet package [Inventor.InternalNames](https://github.com/bretleasure/Invent
 | UseLargeIcon | true | Whether the button will be displayed with a Large Icon |
 | ShowText     | true | Whether the button's label will be displayed |
 | Enabled      | true | Whether the button will be displayed |
+| SequenceNumber | 0 | Used to control the order that the buttons are added (if creating multiple buttons). Buttons are ordered lowest to highest from Left to Right / Top to Bottom |
 
 
