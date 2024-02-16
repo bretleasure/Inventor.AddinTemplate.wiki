@@ -1,1 +1,2 @@
-Welcome to the Inventor.AddinTemplate wiki!
+<!-- toc -->
+- [Creating Buttons](#creating-buttons)
