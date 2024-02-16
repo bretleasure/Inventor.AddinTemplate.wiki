@@ -1,2 +1,2 @@
 <!-- toc -->
-- [Creating Buttons](#creating-buttons)
+- [Creating Buttons](/creating-buttons)
