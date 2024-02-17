@@ -32,7 +32,7 @@ The code that should run when the button is clicked should be placed in the `Exe
 The NuGet package [Inventor.InternalNames](https://github.com/bretleasure/Inventor.InternalNames) is referenced in this template and contains all of the Internal Names for the Inventor Ribbon, RibbonTabs, and RibbonPanels. 
 
 ### Icon Resources
-Button icons need to be .PNG files and be added to the project as embedded resources.
+Button icons need to be .PNG files and be added to the project as embedded resources. Large icons should be 32px by 32px and small icons should be 16px by 16px.
 
 ## Optional Properties
 
