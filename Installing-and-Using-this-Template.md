@@ -1,4 +1,4 @@
-The easiest way to install this template is by using the dotnet CLI. 
+The easiest way to install this template is by using the [dotnet CLI](https://dotnet.microsoft.com/en-us/download/dotnet). 
 
 Simply run the following command and the project will then show in Visual Studio and JetBrains Rider
 
